@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #eef2f7;
+    color: #1f2d3d;
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #1f3a5f;
+    margin-bottom: 10px;
+}
+
+a {
+    color: #1f6fd1;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+form {
+    background: #ffffff;
+    max-width: 440px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+form br {
+    display: none;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    padding: 9px 11px;
+    margin: 6px 0 16px 0;
+    border: 1px solid #c5ced9;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    background: #ffffff;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1f6fd1;
+    box-shadow: 0 0 0 3px rgba(31, 111, 209, 0.15);
+}
+
+button {
+    background: #1f6fd1;
+    color: #ffffff;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1958a8;
+}
+
+form a {
+    margin-left: 12px;
+    font-weight: normal;
+}
+
+p a[href="add_flight.php"] {
+    display: inline-block;
+    background: #2e8b57;
+    color: #ffffff;
+    padding: 9px 18px;
+    border-radius: 6px;
+}
+
+p a[href="add_flight.php"]:hover {
+    background: #256f46;
+    text-decoration: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    font-size: 14px;
+}
+
+th {
+    background: #1f3a5f;
+    color: #ffffff;
+    text-align: left;
+    padding: 11px 10px;
+    border: none;
+}
+
+td {
+    padding: 10px;
+    white-space: nowrap;
+    border: none;
+    border-bottom: 1px solid #e3e8ef;
+}
+
+tr:hover td {
+    background: #f5f8fc;
+}
+
+td form {
+    display: inline;
+    background: none;
+    padding: 0;
+    box-shadow: none;
+    margin-left: 8px;
+}
+
+td button {
+    background: #c0392b;
+    padding: 5px 12px;
+    font-size: 13px;
+}
+
+td button:hover {
+    background: #a5281c;
+}
